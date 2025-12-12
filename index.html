@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Nutricional</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="prototipo2.JS" defer></script>
+
+</head>
+<body>
+<!-- Transcion de inicio--> 
+<div id="pantalla-inicial">
+  <div class="logo-inicial">
+  </div>
+</div>
+
+<!-- Portada Calculadura-->
+  <section id="portada" class="portada">
+    <div class="contenido-portada">
+      <h1>🍽️ Bienvenido a la pagina donde encontraras diferentes opciones
+        sobre tu salud nutricional</h1>
+      <p>Selecciona y elige lo mejor para ti.</p>
+      <a href="nutricion.html" class="boton-portada">Calculadora de calorias</a>
+      <a href="imc.html" class="boton-portada secundario">Calculadora de IMC</a>
+    </div>
+  </section>
+  
+  
+  <!--Seccion de contacto-->
+<section id="#contacto" class="card">
+    <h2>Contacto 📩</h2>
+    <p>¿Tienes dudas, sugerencias o quieres reportar un error? Nos encantaría escucharte.</p>
+    
+    
+    <!--Codigo de web3forms-->
+    <form action="https://api.web3forms.com/submit" method="POST" id="formularioContacto">
+      <!-- Clave de acceso (access_key) -->
+      <input type="hidden" name="access_key" value="0404f37b-6b18-4d2d-88ad-572f5d41d44d">
+      
+      <!-- Configuración adicional -->
+      <input type="hidden" name="subject" value="Nuevo mensaje desde NutriCalc">
+      <input type="hidden" name="from_name" value="NutriCalc - Formulario Web">
+      
+      <!-- Honeypot para prevenir spam (no borrar) -->
+      <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+      
+      <div class="grupo">
+        <label for="nombre">Nombre completo: *</label>
+        <input 
+          type="text" 
+          id="nombre" 
+          name="nombre" 
+          placeholder="Ej. Juan Pérez" 
+          required
+          minlength="3"
+        >
+      </div>
+      
+      <div class="grupo">
+        <label for="email">Correo electrónico: *</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          placeholder="ejemplo@correo.com" 
+          required
+        >
+      </div>
+      
+      <div class="grupo">
+        <label for="asunto">Asunto:</label>
+        <select id="asunto" name="asunto" required>
+          <option value="">Selecciona un tema</option>
+          <option value="Consulta general">Consulta general</option>
+          <option value="Sugerencia de mejora">Sugerencia de mejora</option>
+          <option value="Reporte de error">Reporte de error</option>
+          <option value="Felicitación">Felicitación</option>
+          <option value="Otro">Otro</option>
+        </select>
+      </div>
+      
+      <div class="grupo">
+        <label for="mensaje">Mensaje: *</label>
+        <textarea 
+          id="mensaje" 
+          name="mensaje" 
+          rows="5" 
+          placeholder="Escribe tu mensaje aquí..." 
+          required
+          minlength="10"
+        ></textarea>
+      </div>
+      
+      <button type="submit" id="btnEnviar">
+        📤 Enviar mensaje
+      </button>
+      
+      <p id="mensajeFormulario" class="nota" style="display: none; margin-top: 15px;"></p>
+      </form>
+    </section>
+<footer>
+    <p>Espero y te agrade Nutricalc</p>
+  </footer>
